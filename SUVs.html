@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Auto World - SUVs</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f0f8ff;
+      color: #333;
+    }
+
+    nav {
+      background-color: #002244;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+    border: 15px solid gray;
+    border-radius: 10px;
+    width: 100px;
+    height: auto;
+	padding: 3px;
+	background-color: white;
+   }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    header {
+      background-color: #002244;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .suv-image {
+      width: 250px;
+      border: 2px solid #004080;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px #ccc;
+      transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    }
+
+    .suv-image img {
+      width: 100%;
+      display: block;
+    }
+
+    .suv-image:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px #aaa;
+      border-color: #0066cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #002244;
+      color: #ccc;
+      font-size: 1rem;
+      border-top: 1px solid #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 1rem;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">
+      <a href="index.html"><img src="Car17.png" alt="Website Logo"></a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="best selling products.html">Best Selling Products</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Welcome to Auto World's SUVs Page</h1>
+    <p>Discover cars that match your lifestyle — from sedans to sports cars, we've got it all.</p>
+  </header>
+
+  <main>
+    <a href="https://www.toyota.com/suv/" target="_blank" class="suv-image">
+      <img src="Car30.jpg" alt="Toyota SUV">
+    </a>
+    <a href="https://www.hyundaiusa.com/suvs" target="_blank" class="suv-image">
+      <img src="Car40.jpg" alt="Hyundai SUV">
+    </a>
+    <a href="https://www.ford.com/suvs/" target="_blank" class="suv-image">
+      <img src="Car50.jpg" alt="Ford SUV">
+    </a>
+    <a href="https://www.jeep.com/" target="_blank" class="suv-image">
+      <img src="Car500.jpg" alt="Jeep SUV">
+    </a>
+  </main>
+
+  <footer>
+    &copy; 2025 Auto World. All rights reserved. | Designed with 🚗 by Auto World Team
+  </footer>
+
+</body>
+</html>
